@@ -18,6 +18,14 @@
 | :---: | :---: | :---: |
 | [![飞控板正面装配与板边天线](flight-controller-3d.png)](flight-controller-3d.png) | [![顶层主控及外围电路布线](flight-controller.png)](flight-controller.png) | [![底层四组电机接口及走线](flight-controller-bottom.png)](flight-controller-bottom.png) |
 
+## TI 电赛核心板
+
+主控位于板面中部，引脚向左右两侧的双排排针引出，方便连接外设。板顶集中布置 SWD 调试接口、S1 和 S2 两个按键及 LED 指示灯，便于程序下载与现场调试。底层可见晶振 Y1 和多组贴片阻容器件。
+
+| 嘉立创 EDA · PCB 顶层 | 嘉立创 EDA · PCB 底层 |
+| :---: | :---: |
+| [![TI 核心板顶层的主控扇出、排针与 SWD 接口](ti-core-top.png)](ti-core-top.png) | [![TI 核心板底层的晶振与阻容布局](ti-core-bottom.png)](ti-core-bottom.png) |
+
 点击图片可查看原图。下方其他项目为简化布线图，青绿色和蓝色分别表示顶层与底层走线，金色表示焊盘。
 
 ## 机器人与运动控制
