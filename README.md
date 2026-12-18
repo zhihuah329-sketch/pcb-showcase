@@ -18,9 +18,9 @@
 | :---: | :---: | :---: |
 | [![飞控板正面装配与板边天线](flight-controller-3d.png)](flight-controller-3d.png) | [![顶层主控及外围电路布线](flight-controller.png)](flight-controller.png) | [![底层四组电机接口及走线](flight-controller-bottom.png)](flight-controller-bottom.png) |
 
-## TI 电赛核心板
+## TI MSPM0G3507 电赛核心板
 
-主控位于板面中部，引脚向左右两侧的双排排针引出，方便连接外设。板顶集中布置 SWD 调试接口、S1 和 S2 两个按键及 LED 指示灯，便于程序下载与现场调试。底层可见晶振 Y1 和多组贴片阻容器件。
+核心板采用 TI MSPM0G3507 单片机，主控位于板面中部，引脚通过左右两侧的双排排针连接外设。板顶集中布置 SWD 调试接口、S1 和 S2 两个按键及 LED 指示灯，便于程序下载与现场调试。底层可见晶振 Y1 和多组贴片阻容器件。
 
 | 嘉立创 EDA · PCB 顶层 | 嘉立创 EDA · PCB 底层 |
 | :---: | :---: |
