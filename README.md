@@ -10,14 +10,23 @@
 | :---: | :---: |
 | [![蓝色电源板与两路调节电位器](dual-power-3d.png)](dual-power-3d.png) | [![双路电源板的铜箔、过孔及尺寸标注](dual-power.png)](dual-power.png) |
 
+## 四轴飞行器控制板 · 约 53 × 62 mm
+
+控制板采用 STM32F103C8T6 主控。顶层集中布置主控和外围电路，板边设有 PCB 天线、复位按键和状态指示灯。底层的四组电机接口分布在板身两侧，四个机臂末端各预留一个安装孔。
+
+| 嘉立创 EDA · 3D 装配视图 | PCB 顶层 | PCB 底层 |
+| :---: | :---: | :---: |
+| [![飞控板正面装配与板边天线](flight-controller-3d.png)](flight-controller-3d.png) | [![顶层主控及外围电路布线](flight-controller.png)](flight-controller.png) | [![底层四组电机接口及走线](flight-controller-bottom.png)](flight-controller-bottom.png) |
+
 点击图片可查看原图。下方其他项目为简化布线图，青绿色和蓝色分别表示顶层与底层走线，金色表示焊盘。
 
 ## 机器人与运动控制
 
-| ROS 2 小车底盘接口板 · 100 × 100 mm | 四轴飞行器控制板 · 53 × 62 mm |
-| :--- | :--- |
-| [![底盘接口板的核心板插座与电机走线](ros-chassis.png)](ros-chassis.png) | [![飞控板的中心控制区与四臂布线](flight-controller.png)](flight-controller.png) |
-| 以 STM32 核心板为中心引出串口、定时器通道和电机控制信号。RDK X3 根据 LD06 激光雷达数据完成 SLAM 建图和 Nav2 导航，通过串口向底盘发送运动指令。 | 主控与传感器接口集中在板框中部，四路电机信号沿机臂向外引出。改良版包含蓝牙串口和无线通信接口。 |
+### ROS 2 小车底盘接口板 · 100 × 100 mm
+
+以 STM32 核心板为中心引出串口、定时器通道和电机控制信号。RDK X3 根据 LD06 激光雷达数据完成 SLAM 建图和 Nav2 导航，通过串口向底盘发送运动指令。
+
+<img src="ros-chassis.png" alt="底盘接口板的核心板插座与电机走线" width="480">
 
 ### 四路舵机接口板 · 90 × 80 mm
 
