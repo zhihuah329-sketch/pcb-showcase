@@ -26,6 +26,18 @@
 | :---: | :---: |
 | [![TI 核心板顶层的主控扇出、排针与 SWD 接口](ti-core-top.png)](ti-core-top.png) | [![TI 核心板底层的晶振与阻容布局](ti-core-bottom.png)](ti-core-bottom.png) |
 
+## TI 四层扩展板 · 140 × 58 mm
+
+板左侧集中布置电源输入、开关和供电电路，右侧预留核心板插座，四个按键沿右侧板边排列。扩展接口分布在上下两条长边，内层走线绕开中央安装孔，连接核心板与外围接口。
+
+[![TI 扩展板的嘉立创 EDA 3D 装配视图](ti-expansion-3d.png)](ti-expansion-3d.png)
+
+| PCB 顶层 | PCB 底层 |
+| :---: | :---: |
+| [![顶层器件布局与尺寸标注](ti-expansion-top.png)](ti-expansion-top.png) | [![底层铺铜与过孔分布](ti-expansion-bottom.png)](ti-expansion-bottom.png) |
+| **内层走线（金色）** | **内层走线（绿色）** |
+| [![金色内层的接口走线](ti-expansion-gold.png)](ti-expansion-gold.png) | [![绿色内层的接口走线](ti-expansion-green.png)](ti-expansion-green.png) |
+
 ## 四路舵机接口板 · 90 × 80 mm
 
 四组电路横向并排，每路配有调节电位器、滤波电容和三针舵机接口。四个接口沿板下沿排列，与上方的调节电位器一一对应，方便接线和逐路调试。
